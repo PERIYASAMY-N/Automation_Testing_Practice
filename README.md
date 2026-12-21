@@ -1,4 +1,4 @@
-# Automation Testing Practice
+![Automation Testing Practice](assets/readme-title.svg)
 
 A hands-on repository for learning and practising **web UI automation testing** with Java and Selenium WebDriver. It contains practice exercises and examples covering Selenium fundamentals, browser interactions, and Behaviour-Driven Development (BDD).
 
